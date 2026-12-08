@@ -13,12 +13,31 @@ This project covers installing [Proxmox Virtual Environment](https://www.youtube
 ## Steps
 
 1. Download the Proxmox VE ISO file and Rufus onto your computer.
+
+
 2. Plug in your USB flash drive and use Rufus to create a bootable Proxmox installation USB drive.
-4. Connect the GL.iNet Opal (GL-SFT1200) to Wi-Fi or your network so your lab has internet and local connectivity, then plug an Ethernet cable from an Opal LAN port into the Lenovo M910q.
-5. Plug a monitor, keyboard, and mouse directly into the Lenovo M910q (instead of using a KVM), and insert the bootable USB drive.
-6. Power on the Lenovo M910q and repeatedly press `F12` to open the boot menu.
-7. Use the arrow keys to highlight the USB flash drive and press `Enter` to start the Proxmox installer.
-8. Follow the on-screen Proxmox installation prompts, choose your target drive, and set your root password and management IP address (such as `192.168.8.10`).
-9. Finish the installation and reboot the Lenovo M910q when prompted, removing the USB drive once it starts booting into Proxmox.
-10. Connect your laptop to the Opal network and open `https://<your-proxmox-ip>:8006/` (for example, `https://192.168.8.10:8006/`) in a web browser to log in to the Proxmox web dashboard.
-11. Switch from the enterprise repository to the no-subscription repository (or run the post-install setup) so system updates install cleanly without subscription errors.
+
+
+3. Connect the GL.iNet Opal (GL-SFT1200) to Wi-Fi or your network so your lab has internet and local connectivity, then plug an Ethernet cable from an Opal LAN port into the Lenovo M910q.
+
+
+4. Plug a monitor, keyboard, and mouse directly into the Lenovo M910q (instead of using a KVM), and insert the bootable USB drive.
+
+
+5. Power on the Lenovo M910q and repeatedly press `F12` to open the boot menu.
+
+
+6. Use the arrow keys to highlight the USB flash drive and press `Enter` to start the Proxmox installer.
+
+
+7. Follow the on-screen Proxmox installation prompts, choose your target drive, and set your root password and management IP address (such as `192.168.8.10`).
+
+
+8. Finish the installation and reboot the Lenovo M910q when prompted, removing the USB drive once it starts booting into Proxmox.
+
+
+9. Connect your laptop to the Opal network and open `https://<your-proxmox-ip>:8006/` (for example, `https://192.168.8.10:8006/`) in a web browser to log in to the Proxmox web dashboard.
+
+
+10. Switch from the enterprise repository to the no-subscription repository (or run the post-install setup) so system updates install cleanly without subscription errors.
+    
